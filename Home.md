@@ -8,3 +8,6 @@ The use of Xcipion is free, and it cannot be redistributed at any cost. The sour
 
 You may install Xcipion in any Linux computer from the source code, or if you prefer, use any of the virtual machines with Xcipion installed (open with VirtualBox, [Linux Mint 32 bits](https://drive.google.com/open?id=0BwsoPX8utMVoUnpNZFJpT0t2OHM), [Linux Mint 64 bits](https://drive.google.com/open?id=0BwsoPX8utMVoRGxEZW1MR3JHUlE)).
 
+## Disclaimer
+
+The developers of Xcipion decline any responsibility for any calculation error or execution error of Xcipion. We try to keep the software as up-to-date, precise and broadly applicable as possible. We appreciate feedback on the use of the software and we are committed to fix any error in the calculations. But the user must verify any result taken from Xcipion.
