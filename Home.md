@@ -6,7 +6,7 @@ This project is developed by the company [Kinestat Pharma](http://www.kinestatph
 
 The use of Xcipion is free, and it cannot be redistributed at any cost. The source code is open and you are free (and invited) to contribute to it.
 
-You may install Xcipion in any Linux computer from the source code, or if you prefer, use any of the virtual machines with Xcipion installed (open with VirtualBox, [Linux Mint 32 bits](https://drive.google.com/open?id=0BwsoPX8utMVoUnpNZFJpT0t2OHM), [Linux Mint 64 bits](https://drive.google.com/open?id=0BwsoPX8utMVoRGxEZW1MR3JHUlE)).
+You may install Xcipion in any Linux computer from the source code, or if you prefer, use any of the virtual machines with Xcipion installed (open with VirtualBox, [Linux Mint 32 bits](https://drive.google.com/open?id=0BwsoPX8utMVoUnpNZFJpT0t2OHM), [Linux Mint 64 bits](https://drive.google.com/open?id=0BwsoPX8utMVoRGxEZW1MR3JHUlE); these machines are currently (July 8th, 2017) outdated, still you may use them and then upgrade the Xcipion software to the latest stable release)).
 
 ## Disclaimer
 
