@@ -50,6 +50,8 @@ All the code in Xcipion is open source and its changes are carefully tracked. Yo
 
 so that it can be known exactly with which code an analysis has been executed. Moreover, the software can be moved back to that state and the results exactly replicated.
 
+Absolutely all operations inside Xcipion are recorded and their log files stored. Once a result is generated, we associate to it a hash code that depends on the file content and the time of production. If any of the two changes, the change is detected by the system and the result flagged as unreliable. The only way of getting rid of some result is by deleting it from the system. Once the project is finished, its current state shows all the necessary steps to go from the data import to the final result.
+
 # Do I have to do qualify the software or is it already done?
 
 **Every new software installation must be qualified** because results depend on both the software **AND** the machine on which it is run. Everything in Xcipion is free and open-source, and you may perform the qualification by yourself, or you may contact info@kinestat.com for accessing already qualified machines running in the cloud (Amazon).
