@@ -44,7 +44,11 @@ After verifying that the installation is correct. We recommend to run the operat
 
 # Open source code
 
-All the code in Xcipion is open source and its changes are carefully tracked. You may see the code at https://github.com/cossorzano/scipion and its changes at https://github.com/cossorzano/scipion/commits/master.
+All the code in Xcipion is open source and its changes are carefully tracked. You may see the code at https://github.com/cossorzano/scipion and its changes at https://github.com/cossorzano/scipion/commits/master. Each Xcipion installation has a unique hash code that can be retrieved with
+
+    git rev-parse HEAD
+
+so that it can be known exactly with which code an analysis has been executed. Moreover, the software can be moved back to that state and the results exactly replicated.
 
 # Do I have to do qualify the software or is it already done?
 
