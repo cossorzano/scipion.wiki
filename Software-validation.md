@@ -42,6 +42,10 @@ The config.log and install.log should not have any red message. In scipion-17.05
 
 After verifying that the installation is correct. We recommend to run the operational qualification to verify that the calculations in this software/hardware combination are correct.
 
+# Open source code
+
+All the code in Xcipion is open source and its changes are carefully tracked. You may see the code at https://github.com/cossorzano/scipion and its changes at https://github.com/cossorzano/scipion/commits/master.
+
 # Do I have to do qualify the software or is it already done?
 
 **Every new software installation must be qualified** because results depend on both the software **AND** the machine on which it is run. Everything in Xcipion is free and open-source, and you may perform the qualification by yourself, or you may contact info@kinestat.com for accessing already qualified machines running in the cloud (Amazon).
