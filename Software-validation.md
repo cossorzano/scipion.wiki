@@ -12,7 +12,7 @@ Finally, the observed data is noisy (when we say that 30 minutes after the oral 
 
 All this results in a variability of the DE parameters. The answer is considered to be correct as long as the parameters fall within an acceptable, predefined range. In our 86400 example, the answer is considered to be correct if the number of seconds per minute is estimated to be between 59.5 and 60.5.
 
-Xcipion comes with a suite of tests whose results are known for free. These tests construct the inputs for multiple protocols and verify that the answer is the expected one. To run these tests, go into the xcipion installation directory and run 
+Xcipion comes with a free suite of tests whose results are known (there is no other commercial test suite, the free suite covers all protocols in Xcipion). These tests construct the inputs for multiple protocols and verify that the answer is the expected one. To run these tests, go into the xcipion installation directory and run 
 
     ./scipion tests >& tests.log
     grep -i error tests.log
