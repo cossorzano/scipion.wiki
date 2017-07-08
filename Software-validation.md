@@ -44,7 +44,7 @@ After verifying that the installation is correct. We recommend to run the operat
 
 # Do I have to do qualify the software or is it already done?
 
-**Every new software installation must be qualified** because results depend on both the software **AND** the machine on which it is run. Everythin is Xcipion is free and open-source, and you may perform the qualification by yourself, or you may contact info@kinestat.com for accessing already qualified machines running in the cloud (Amazon).
+**Every new software installation must be qualified** because results depend on both the software **AND** the machine on which it is run. Everything in Xcipion is free and open-source, and you may perform the qualification by yourself, or you may contact info@kinestat.com for accessing already qualified machines running in the cloud (Amazon).
 
 # Useful resources
 
