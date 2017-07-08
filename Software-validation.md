@@ -50,7 +50,7 @@ All the code in Xcipion is open source and its changes are carefully tracked. Yo
 
 so that it can be known exactly with which code an analysis has been executed. Moreover, the software can be moved back to that state and the results exactly replicated.
 
-Absolutely all operations inside Xcipion are recorded and their log files stored. Once a result is generated, we associate to it a hash code that depends on the file content and the time of production. If any of the two changes, the change is detected by the system and the result flagged as unreliable. The only way of getting rid of some result is by deleting it from the system. Once the project is finished, its current state shows all the necessary steps to go from the data import to the final result.
+Absolutely all operations inside Xcipion are recorded and their log files stored. Once a result is generated, we associate to it a hash code that depends on the file content and the time of production. If any of the two changes, the change is detected by the system and the result flagged as unreliable. The only way of getting rid of some result is by deleting it from the system (which is convenient while we are still deciding the best way to analyze some data). Once the project is finished, its current state shows all the necessary steps to go from the data import to the final result, and all its steps can be replicated.
 
 # Do I have to do qualify the software or is it already done?
 
