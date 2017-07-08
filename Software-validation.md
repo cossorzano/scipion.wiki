@@ -2,9 +2,9 @@ You may think of a PKPD software as a calculator. You expect that operations in 
 
 PK, PD, PKPD, PBPK models are nothing more than (more complicated) sequential operations aiming at the analysis and explanation of the observed experimental behaviour of some substance in the body. They normally use differential equations (DE) that is a mathematical tool that helps to explain time variations and physical interactions. Although more complicated, the operator principle is the same. 
 
-# Operational/Performance qualification of Scipion
+# Operational/Performance qualification of Xcipion
 
-Every Scipion installation **must be validated** to make sure that there is no problem with this version of the software and hardware. We must be sure that the software is returning the right answer if it is given certain data (in our example above if we input 24 times 60 times 60, the calculator must answer 86400). This is called Operational/Performance qualification (OQ/PQ or OPQ). This answer depends on the software as well as the hardware in which it is installed. Finding the parameters of a DE system that better fits some observed data involves several million arithmetic operations (our example of 86400 involved just three of them) and small differences in the hardware, combined with the decisions taken by the search algorithm based on the numbers it sees, result in slightly different answers for the DE parameters. In our 86400 example, it is as if the calculator is returning 86399.999985, the result is still correct (actually with your pocket calculator there is an interesting experiment: A) divide 4 by 3 (answer=1.333333); B) subtract 1 from the result (answer=0.33333); C) multiply the result by 4 (answer: 1.333333, we should be back at the starting point of step B); D) repeat steps B and C 30-40 times, the calculator behaviour is not what you would expect; this experiment has involved no more than 100 operations, at most, fitting DE parameters require several millions).
+Every Xcipion installation **must be validated** to make sure that there is no problem with this version of the software and hardware. We must be sure that the software is returning the right answer if it is given certain data (in our example above if we input 24 times 60 times 60, the calculator must answer 86400). This is called Operational/Performance qualification (OQ/PQ or OPQ). This answer depends on the software as well as the hardware in which it is installed. Finding the parameters of a DE system that better fits some observed data involves several million arithmetic operations (our example of 86400 involved just three of them) and small differences in the hardware, combined with the decisions taken by the search algorithm based on the numbers it sees, result in slightly different answers for the DE parameters. In our 86400 example, it is as if the calculator is returning 86399.999985, the result is still correct (actually with your pocket calculator there is an interesting experiment: A) divide 4 by 3 (answer=1.333333); B) subtract 1 from the result (answer=0.33333); C) multiply the result by 4 (answer: 1.333333, we should be back at the starting point of step B); D) repeat steps B and C 30-40 times, the calculator behaviour is not what you would expect; this experiment has involved no more than 100 operations, at most, fitting DE parameters require several millions).
 
 Additionally, the fitting problem is not uniquely determined and several different sets of DE parameters explain almost equally well the observed data (the statistical theory of sensitivity and identifiability is [rich and very interesting](http://biocomp.cnb.csic.es/~coss/Articulos/Sorzano2014d.pdf#page=118) for the advanced modeller). In our 86400 example, 24x24x60 is 86400, but 24x59.95x60.05 is also 86400.
 
@@ -28,8 +28,26 @@ where XXXX is the label of the tests (typical labels are PK01, PK02, ... PD01, P
 
     ./scipion & 
 
-The installation process itself must also be validated (Installation Qualification).
+# Installation Qualification
+
+Xcipion depends on some external libraries, a Python interpreter, a Linux operating system, etc. Although, it is not normally the case, the installation in **any** machine may be problematic if the dependencies are not satisfied. To install scipion you must download the source code from https://github.com/cossorzano/scipion/releases, uncompress it and install it. The commands are
+
+    wget https://github.com/cossorzano/scipion/archive/v17.05.tar.gz
+    tar zxvf v17.05.tar.gz
+    cd scipion-17.05
+    ./scipion config >& config.log
+    ./scipion install >& install.log
+
+The config.log and install.log should not have any red message. In scipion-17.05/software/log, you also have the installation logging for each of the libraries/packages that xcipion has compiled.
+
+After verifying that the installation is correct. We recommend to run the operational qualification to verify that the calculations in this software/hardware combination are correct.
+
+# Do I have to do qualify the software or is it already done?
+
+**Every new software installation must be qualified** because results depend on both the software **AND** the machine on which it is run. Everythin is Xcipion is free and open-source, and you may perform the qualification by yourself, or you may contact info@kinestat.com for accessing already qualified machines running in the cloud (Amazon).
 
 # Useful resources
 
-https://www.certara.com/2011/03/08/software-validation-do-i-have-to-do-it/
+* https://www.certara.com/2011/03/08/software-validation-do-i-have-to-do-it/
+* https://www.certara.com/2015/01/28/common-misconceptions-about-computer-system-validation/
+* Latest WHO regulation: http://www.who.int/medicines/areas/quality_safety/quality_assurance/Guideline_Validation_Computerized_Systems-Appendix5_QAS16-667.pdf?ua=1
