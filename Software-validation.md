@@ -58,8 +58,13 @@ Absolutely all operations inside Xcipion are recorded and their log files stored
 
 # Useful resources
 
-* https://www.certara.com/2011/03/08/software-validation-do-i-have-to-do-it/
-* https://www.certara.com/2015/01/28/common-misconceptions-about-computer-system-validation/
-* FDA regulation: https://www.fda.gov/RegulatoryInformation/Guidances/ucm085281.htm
-* WHO regulation: http://www.who.int/medicines/areas/quality_safety/quality_assurance/Guideline_Validation_Computerized_Systems-Appendix5_QAS16-667.pdf?ua=1
-* EMA regulation: http://academy.gmp-compliance.org/guidemgr/files/ANNEX11_01-2011_EN.PDF
+* [FDA regulation](https://www.fda.gov/RegulatoryInformation/Guidances/ucm085281.htm)
+* [EMA regulation](http://academy.gmp-compliance.org/guidemgr/files/ANNEX11_01-2011_EN.PDF)
+* [WHO regulation](http://www.who.int/medicines/areas/quality_safety/quality_assurance/Guideline_Validation_Computerized_Systems-Appendix5_QAS16-667.pdf?ua=1)
+
+* [Do I have to validate the software? (Certara)](https://www.certara.com/2011/03/08/software-validation-do-i-have-to-do-it)
+* [Misconceptions about computer validation (Certara)](https://www.certara.com/2015/01/28/common-misconceptions-about-computer-system-validation)
+* [Paper-less validation (Alexion)](http://www.cbinet.com/sites/default/files/files/soto_ivan_session3.pdf)
+
+
+
