@@ -18,7 +18,7 @@ Xcipion comes with a free suite of tests whose results are known (there is no ot
     grep -i error tests.log
     cat tests.log
     
-The test process can go up to 2h depending on the machine. The grep command should not have any message and the cat should show all the logging from the executions in green (no red message should be shown). If there are errors in the test, please, contact info@kinestat.com. 
+The test process can go up to 2h depending on the machine. The grep command should not have any message and the cat should show all the logging from the executions in green (no red message should be shown). If there are errors in the test, please, contact info@kinestatpharma.com. 
 
 You may inspect the results of any of these tests by the command
 
@@ -52,12 +52,14 @@ so that it can be known exactly with which code an analysis has been executed. M
 
 Absolutely all operations inside Xcipion are recorded and their log files stored. Once a result is generated, we associate to it a hash code that depends on the file content and the time of production. If any of the two changes, the change is detected by the system and the result flagged as unreliable. The only way of getting rid of some result is by deleting it from the system (which is convenient while we are still deciding the best way to analyze some data). Once the project is finished, its current state shows all the necessary steps to go from the data import to the final result, and all its steps can be replicated.
 
-# Do I have to do qualify the software or is it already done?
+# Do I have to qualify the software or is it already done?
 
-**Every new software installation must be qualified** because results depend on both the software **AND** the machine on which it is run. Everything in Xcipion is free and open-source, and you may perform the qualification by yourself, or you may contact info@kinestat.com for accessing already qualified machines running in the cloud (Amazon).
+**Every new software installation must be qualified** because results depend on both the software **AND** the machine on which it is run. Everything in Xcipion is free and open-source, and you may perform the qualification by yourself, or you may contact info@kinestatpharma.com for accessing already qualified machines running in the cloud (Amazon).
 
 # Useful resources
 
 * https://www.certara.com/2011/03/08/software-validation-do-i-have-to-do-it/
 * https://www.certara.com/2015/01/28/common-misconceptions-about-computer-system-validation/
-* Latest WHO regulation: http://www.who.int/medicines/areas/quality_safety/quality_assurance/Guideline_Validation_Computerized_Systems-Appendix5_QAS16-667.pdf?ua=1
+* FDA regulation: https://www.fda.gov/RegulatoryInformation/Guidances/ucm085281.htm
+* WHO regulation: http://www.who.int/medicines/areas/quality_safety/quality_assurance/Guideline_Validation_Computerized_Systems-Appendix5_QAS16-667.pdf?ua=1
+* EMA regulation: http://academy.gmp-compliance.org/guidemgr/files/ANNEX11_01-2011_EN.PDF
