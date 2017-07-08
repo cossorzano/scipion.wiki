@@ -18,7 +18,7 @@ Xcipion comes with a free suite of tests whose results are known (there is no ot
     grep -i error tests.log
     cat tests.log
     
-The test process can go up to 2h depending on the machine. The grep command should not have any message and the cat should show all the logging from the executions in green (no red message should be shown). If there are errors in the test, please, contact info@kinestatpharma.com. 
+The test process can go up to 2h depending on the machine. The grep command should only show the error message _ERROR:  Testing general error [83474]_ that is a verification that the error display mechanism is correctly working. The cat should show all the logging from the executions in green (no red message should be shown). If there are errors in the test, please, contact info@kinestatpharma.com. 
 
 You may inspect the results of any of these tests by the command
 
