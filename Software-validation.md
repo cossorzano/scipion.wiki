@@ -64,7 +64,7 @@ Absolutely all operations inside Xcipion are recorded and their log files stored
 
 * [Do I have to validate the software? (Certara)](https://www.certara.com/2011/03/08/software-validation-do-i-have-to-do-it)
 * [Misconceptions about computer validation (Certara)](https://www.certara.com/2015/01/28/common-misconceptions-about-computer-system-validation)
-* [Paper-less validation (Alexion)](http://www.cbinet.com/sites/default/files/files/soto_ivan_session3.pdf)
+* [Risk-based Computer Validation and Paper-less validation (Alexion)](http://www.cbinet.com/sites/default/files/files/Session4_Rivera_Lizzandra_pres.pdf)
 
 
 
