@@ -14,7 +14,7 @@ All this results in a variability of the DE parameters. The answer is considered
 
 Xcipion comes with a free suite of tests whose results are known (there is no other commercial test suite, the free suite covers all protocols in Xcipion). These tests construct the inputs for multiple protocols and verify that the answer is the expected one. To run these tests, go into the xcipion installation directory and run 
 
-    ./scipion tests >& tests.log
+    ./scipion tests --run >& tests.log
     grep -i error tests.log
     cat tests.log
     
