@@ -42,7 +42,7 @@ The config.log and install.log should not have any red message. In scipion-17.05
 
 After verifying that the installation is correct. We recommend to run the operational qualification to verify that the calculations in this software/hardware combination are correct.
 
-# Open source code
+# Traceability and Good Laboratory Practices
 
 All the code in Xcipion is open source and its changes are carefully tracked. You may see the code at https://github.com/cossorzano/scipion and its changes at https://github.com/cossorzano/scipion/commits/master. Each Xcipion installation has a unique hash code that can be retrieved with
 
