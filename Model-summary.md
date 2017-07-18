@@ -1,26 +1,26 @@
 TEST | Models
 --- | ---
-PK01 | 	monocompartment 
-PK02 | 	monocompartment
-PK03 | 	monocompartment
-PK04 | 	monocompartment
-PK05 | 	monocompartment
-PK06 | 	monocompartment
-PK07 | 	two-compartments
-PK08 | 	two-compartments
-PK09 | 	two-compartments
-PK10 | 	two-compartments
-PK11 | 	two-compartments
-PK12 | 	two-compartments
-PK13 | 	two-compartments
-PK14 | 	two-compartments
-PK15 | 	monocompartment
-PK16 | 	two-compartments
-PK17 | 	two-compartments
-PK18 | 	two-compartments
-PK19 | 	
-PK20 | 	
-PK22 | 
-PK25 | 	two-compartments
-PK39 | 	two-compartments
-PK43 | 	monocompartment
+PK01 | 	monocompartment   ![](http://www.sciweavers.org/tex2img.php?eq=%5Cfrac%7BdC%7D%7Bdt%7D%20%3D%20-%5Cfrac%7B0.102802%7D%7B9.846133%7D%20C%20%2B%5Cfrac%7B%201%7D%7B9.846133%7D%20%5Cfrac%7BdD%7D%7Bdt%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+PK02 | 	monocompartment   ![](http://www.sciweavers.org/tex2img.php?eq=%5Cfrac%7BdC%7D%7Bdt%7D%20%3D%20-%5Cfrac%7B0.782335%7D%7B99.587539%7D%20C%20%2B%5Cfrac%7B%201%7D%7B99.587539%7D%20%5Cfrac%7BdD%7D%7Bdt%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+PK03 | 	monocompartment   ![](http://www.sciweavers.org/tex2img.php?eq=%5Cfrac%7BdC%7D%7Bdt%7D%20%3D%20-%5Cfrac%7B0.282148%7D%7B29.824402%7D%20C%20%2B%5Cfrac%7B%201%7D%7B29.824402%7D%20%5Cfrac%7BdD%7D%7Bdt%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+PK04 | 	monocompartment   ![](http://www.sciweavers.org/tex2img.php?eq=%5Cfrac%7BdC%7D%7Bdt%7D%20%3D%20-%5Cfrac%7B0.133930%7D%7B62.025837%7D%20C%20%2B%5Cfrac%7B%201%7D%7B62.025837%7D%20%5Cfrac%7BdD%7D%7Bdt%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+PK05 | 	monocompartment   ![]( ) ![](http://www.sciweavers.org/tex2img.php?eq=%5Cfrac%7BdAu%7D%7Bdt%7D%20%3D%200.351658%20%2A%200.020433C&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+PK06 | 	monocompartment   ![](http://www.sciweavers.org/tex2img.php?eq=%5Cfrac%7BdC%7D%7Bdt%7D%20%3D%20-%5Cfrac%7B0.096516%7D%7B274.589040%7D%20C%20%2B%5Cfrac%7B%201%7D%7B274.589040%7D%20%5Cfrac%7BdD%7D%7Bdt%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+PK07 | 	two-compartments   ![](
+PK08 | 	two-compartments   ![](
+PK09 | 	two-compartments   ![](
+PK10 | 	two-compartments   ![](
+PK11 | 	two-compartments   ![](
+PK12 | 	two-compartments   ![](
+PK13 | 	two-compartments   ![](
+PK14 | 	two-compartments   ![](
+PK15 | 	monocompartment   ![](http://www.sciweavers.org/tex2img.php?eq=%5Cfrac%7BdC%7D%7Bdt%7D%20%3D%20-%5Cfrac%7B0.709730%7D%7B5.027907%7D%20C%20%2B%5Cfrac%7B%201%7D%7B5.027907%7D%20%5Cfrac%7BdD%7D%7Bdt%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
+PK16 | 	two-compartments   ![](
+PK17 | 	two-compartments   ![](
+PK18 | 	two-compartments   ![](
+PK19 | 	   ![](
+PK20 | 	   ![](
+PK22 |    ![](
+PK25 | 	two-compartments   ![](
+PK39 | 	two-compartments   ![](
+PK43 | 	monocompartment   ![](http://www.sciweavers.org/tex2img.php?eq=%5Cfrac%7BdC%7D%7Bdt%7D%20%3D%20-%5Cfrac%7B0.030133%7D%7B20.924299%7D%20C%20%2B%5Cfrac%7B%201%7D%7B20.924299%7D%20%5Cfrac%7BdD%7D%7Bdt%7D&bc=White&fc=Black&im=jpg&fs=12&ff=arev&edit=0)
